@@ -1,0 +1,20 @@
+body {
+  background-color: #b3e5fc; 
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+}
+
+
+@media (min-width: 768px) {
+  body {
+    background-color: #81c784; 
+  }
+}
+
+
+@media (min-width: 1200px) {
+  body {
+    background-color: #ffb74d; 
+  }
+}
